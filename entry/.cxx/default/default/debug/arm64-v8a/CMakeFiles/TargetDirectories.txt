@@ -1,0 +1,4 @@
+C:/Users/lzx13/Downloads/XEngine-Codelab-VulkanDemo-cpp/XEngine-codelab-Vulkan-TemporalUpscaleDemo-cpp/entry/.cxx/default/default/debug/arm64-v8a/CMakeFiles/nativerender.dir
+C:/Users/lzx13/Downloads/XEngine-Codelab-VulkanDemo-cpp/XEngine-codelab-Vulkan-TemporalUpscaleDemo-cpp/entry/.cxx/default/default/debug/arm64-v8a/CMakeFiles/libktx.dir
+C:/Users/lzx13/Downloads/XEngine-Codelab-VulkanDemo-cpp/XEngine-codelab-Vulkan-TemporalUpscaleDemo-cpp/entry/.cxx/default/default/debug/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/lzx13/Downloads/XEngine-Codelab-VulkanDemo-cpp/XEngine-codelab-Vulkan-TemporalUpscaleDemo-cpp/entry/.cxx/default/default/debug/arm64-v8a/CMakeFiles/rebuild_cache.dir

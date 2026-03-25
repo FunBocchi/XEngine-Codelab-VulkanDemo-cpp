@@ -1,0 +1,1 @@
+C:\Users\lzx13\Downloads\XEngine-Codelab-VulkanDemo-cpp\XEngine-codelab-Vulkan-TemporalUpscaleDemo-cpp\entry\.cxx\default\default\debug\arm64-v8a
